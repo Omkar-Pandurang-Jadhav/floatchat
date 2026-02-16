@@ -1,0 +1,1 @@
+ARGO floats measure three primary variables: temperature, salinity, and pressure.

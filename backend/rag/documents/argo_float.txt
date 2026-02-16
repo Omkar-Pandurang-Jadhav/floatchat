@@ -1,0 +1,1 @@
+An ARGO float is an autonomous oceanographic instrument that drifts with ocean currents and periodically dives to collect data.

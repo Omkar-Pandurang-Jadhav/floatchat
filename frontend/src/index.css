@@ -1,0 +1,17 @@
+/* Base reset */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Prevent unwanted overflow */
+body {
+  overflow: hidden;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Utility */
+* {
+  box-sizing: border-box;
+}

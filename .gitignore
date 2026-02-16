@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.eggs/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+ENV/
+pytest_cache/
+.mypy_cache/
+.dmypy.json
+
+# Node / Frontend
+node_modules/
+.npm/
+.pnpm-store/
+dist/
+build/
+.vite/
+yarn*
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Env & data
+.env.local
+.env.*
+!.env.example
+data/netcdf/**
+data/raw_scraped/**
+data/metadata_backup/**
+backend/storage/cache/**
+backend/storage/temp/**
+backend/storage/exports/**
+backend/rag/chroma_db/**
